@@ -1,0 +1,4 @@
+timestamp,segment_id,hour,minute,day_of_week,is_weekend,current_speed_kmph,free_flow_speed_kmph,current_travel_time_sec,free_flow_travel_time_sec,confidence,congestion_index,temp_c,humidity,visibility_m,weather_condition,rain_1h_mm
+2026-12-14 11:38:53,unkal_to_bvb,11,38,0,0,29,37,701,549,0.656587,0.216,29.01,37,6000,Clouds,0.0
+2026-12-14 11:38:53,bvb_main_gate,11,38,0,0,29,37,701,549,0.656587,0.216,29.01,37,6000,Clouds,0.0
+2026-12-14 11:38:53,vidyanagar_circle,11,38,0,0,29,37,701,549,0.656587,0.216,29.01,37,6000,Clouds,0.0
